@@ -1,3 +1,4 @@
+<div align="center">
 
 <a href="https://github.com/arpz-dev/arpz-dev"><img src="./assets/arypaniz-banner.svg#star" alt="Star this repository" width="25%"></a><a href="https://www.instagram.com/arypaniz/"><img src="./assets/arypaniz-banner.svg#instagram" alt="Instagram" width="25%"></a><img src="./assets/arypaniz-banner.svg#x" alt="X / Twitter" width="25%"><a href="mailto:arpz.digital@gmail.com"><img src="./assets/arypaniz-banner.svg#email" alt="Email" width="25%"></a>
 
